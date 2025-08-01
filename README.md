@@ -1,0 +1,1 @@
+© Copyright 2025 by [Angelo Ripamonti](https://github.com/AngeloRipamonti) - All rights reserved.
